@@ -17,6 +17,16 @@ public class Usuario{
         this.estado = estado;
     }
 
+    public Usuario (int id, String nombre, String apellidos, String dni, String telefono, String correo){
+        this.id_usuario = id;
+        this.nombre = nombre;
+        this.apellidos = apellidos;
+        this.dni = dni;
+        this.telefono = telefono;
+        this.correo = correo;
+        this.estado = EstadoUsuario.ACTIVO;
+    }
+
     public Usuario(){
         this.id_usuario = -1;
         this.nombre = "";
